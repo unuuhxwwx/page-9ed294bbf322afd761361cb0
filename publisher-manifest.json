@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "ab4d4ad3138ef3666f425281",
+  "owner": "unuuhxwwx",
+  "repo": "page-9ed294bbf322afd761361cb0",
+  "title": "KUGO",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "9ed294bbf322afd761361cb0",
+      "a": "KUGO",
+      "b": "稳定全球clash加速器",
+      "entity": "KUGO",
+      "brand": "KUGO",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "0ba599e4b8b8da5b6e9b42ec786fb9cb9890259729f7ca902421cf09b2741222",
+      "content": {
+        "primary_entity": "KUGO",
+        "keyword1": "KUGO",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_DESCRIPTION": "，KUGO 提供基础版、旗舰版与团队版三档订阅，月付从 ¥15 起，年付可享 ¥150/年、¥350/年与 ¥850/年。基础版适合 3 台设备、100GB 流量；旗舰版支持 5 台设备、300GB 流量与 IPLC 专线优化；团队版覆盖 20 台设备、1000GB 流量及专属路由与客户经理。客户端支持 Clash 等主流订阅配置，按设备数、流量与预算选择即可。",
+          "AI_HERO_SUBTITLE": "多档订阅适配不同设备规模",
+          "AI_HERO_INTRO": "KUGO 提供基础版、旗舰版和团队版三档订阅，月付从 ¥15 起，年付分别 ¥150、¥350 与 ¥850。按设备数量、每月流量和线路偏好挑选套餐，再用 Clash 等客户端导入订阅即可使用。",
+          "AI_VISUAL_TITLE": "KUGO 加速订阅",
+          "AI_HIGHLIGHT_1": "三档订阅覆盖个人到团队",
+          "AI_HIGHLIGHT_2": "旗舰版含 IPLC 游戏加速",
+          "AI_HIGHLIGHT_3": "按设备数与流量灵活选择",
+          "AI_FEATURES_TITLE": "套餐与设备选择要点",
+          "AI_FEATURES_INTRO": "从设备数量、月流量和线路需求出发，快速匹配合适方案。",
+          "AI_FEATURE_TITLE_1": "按设备数选套餐",
+          "AI_FEATURE_TEXT_1": "基础版支持 3 台，旗舰版 5 台，团队版 20 台设备同时在线。",
+          "AI_FEATURE_TITLE_2": "按流量周期评估",
+          "AI_FEATURE_TEXT_2": "每月 100GB、300GB 或 1000GB 流量，年付价格更划算。",
+          "AI_FEATURE_TITLE_3": "按线路需求匹配",
+          "AI_FEATURE_TEXT_3": "旗舰版提供 IPLC 专线优化，团队版含 VIP 高带宽节点与定制路由。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLIENTS_INTRO": "根据设备系统选择 Clash 等客户端，导入订阅链接即可使用。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版 ¥15/月，适合 3 台设备与 100GB 流量；旗舰版 ¥35/月，含 5 台设备、300GB 流量与 IPLC 专线；团队版 ¥85/月，提供 20 台设备、1000GB 流量及专属服务。年付分别 ¥150、¥350、¥850。",
+          "AI_GUIDE_TITLE": "订阅配置步骤",
+          "AI_GUIDE_INTRO": "先选套餐，再确认设备适配，最后按客户端文档导入订阅。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TEXT_1": "根据设备数量、月流量和线路需求，从基础版、旗舰版或团队版中挑选。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认设备系统与客户端类型，核对该客户端对订阅格式的支持情况。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "依照所选客户端文档，粘贴订阅链接并完成节点更新。",
+          "AI_CLOSING_TITLE": "选对套餐轻松连接",
+          "AI_CLOSING_TEXT": "按设备数和流量需求选定 KUGO 套餐，导入订阅开始使用。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_ANSWER_1": "同时在线设备数按套餐区分：基础版 3 台、旗舰版 5 台、团队版 20 台。达到上限后新设备需等待或升级套餐，日常可在客户端里查看当前连接状态。",
+          "AI_FAQ_ANSWER_2": "基础版每月 100GB，旗舰版 300GB，团队版 1000GB。流量按自然月重置，视频与游戏消耗较快，可按日均使用量估算所选套餐是否够用。",
+          "AI_FAQ_ANSWER_3": "基础版使用普通线路节点池，旗舰版与团队版开放更多高带宽与优化线路，其中旗舰版针对游戏场景做了专线优化，团队版提供 VIP 专属节点。",
+          "AI_FAQ_ANSWER_4": "月付灵活、年付更省，各套餐均支持月付与年付。基础版年付约 ¥150、旗舰版约 ¥350、团队版约 ¥850，可按使用时长选择周期。",
+          "AI_FAQ_ANSWER_5": "先确认设备系统与同时在线数量，再按每月流量需求选择对应套餐，随后在客户端内导入订阅链接，即可在常用设备上切换使用。",
+          "AI_FAQ_QUESTION_1": "一个套餐能同时几台设备使用？",
+          "AI_FAQ_QUESTION_2": "每月流量额度是多少、用完怎么办？",
+          "AI_FAQ_QUESTION_3": "不同套餐的线路有什么区别？",
+          "AI_FAQ_QUESTION_4": "月付和年付怎么选更划算？",
+          "AI_FAQ_QUESTION_5": "第一次使用该从哪里开始配置？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "zl7o5j.cn",
+    "host": "zl7o5j.cn"
+  },
+  "file_hashes": {
+    "index.html": "52be8d8659d15fa5b10e26a8e1c53ee18051fa1aec34ce73299c9d216df96a4a",
+    "sitemap.xml": "d6b7ebf07e710004d226d65bcbe15723f25f025f7301b0a63d103c553c7ec617",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "850a5e33ac0d0bf71edeb4e31b56b4d5c885e492f286b132ed81692f63d2345a",
+    "robots.txt": "9e5551304f994c92f1b55aecb82ba610777052a6fb479233dd6a320c9a78d415",
+    "423249de3b3d0a5a76f8bd94d8d1f18c.txt": "78d7ed7a88657c9fc7834e479016d31b08488a502ac9a14d93935bf20cd42522"
+  },
+  "revision": "6dd7f65914add42a9b8514cbb15be7a70c9ef5eb305d552c21eeb765d032ac02"
+}
